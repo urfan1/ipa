@@ -52,15 +52,11 @@ struct ContentView: View {
             .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("支付详情演示")
             .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
-                    Button("恢复默认") { showReset = true }
-                }
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button(tab == 0 ? "预览" : "编辑") { tab = 1 - tab }
-                        .fontWeight(.semibold)
-                }
-            }
+            .navigationBarItems(
+                leading: Button("恢复默认") { showReset = true },
+                trailing: Button(tab == 0 ? "预览" : "编辑") { tab = 1 - tab }
+                    .fontWeight(.semibold)
+            )
             .alert("恢复默认演示内容？", isPresented: $showReset) {
                 Button("取消", role: .cancel) {}
                 Button("恢复", role: .destructive) { reset() }
