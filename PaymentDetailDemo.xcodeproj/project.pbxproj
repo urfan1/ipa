@@ -1,0 +1,27 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+ B20000000000000000000008 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000005; };
+ B20000000000000000000005 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+ B20000000000000000000006 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+ B20000000000000000000007 /* PaymentDetailDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PaymentDetailDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+ B20000000000000000000002 = {isa = PBXGroup; children = (B20000000000000000000003, B20000000000000000000004,); sourceTree = "<group>"; };
+ B20000000000000000000003 = {isa = PBXGroup; children = (B20000000000000000000005, B20000000000000000000006,); path = PaymentDetailDemo; sourceTree = "<group>"; };
+ B20000000000000000000004 = {isa = PBXGroup; children = (B20000000000000000000007,); name = Products; sourceTree = "<group>"; };
+ B20000000000000000000009 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B20000000000000000000008,); runOnlyForDeploymentPostprocessing = 0; };
+ B2000000000000000000000A = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ B2000000000000000000000B = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ B2000000000000000000000C = {isa = PBXNativeTarget; buildConfigurationList = B2000000000000000000000E; buildPhases = (B20000000000000000000009, B2000000000000000000000A, B2000000000000000000000B,); buildRules = (); dependencies = (); name = PaymentDetailDemo; productName = PaymentDetailDemo; productReference = B20000000000000000000007; productType = "com.apple.product-type.application"; };
+ B20000000000000000000001 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {B2000000000000000000000C = {CreatedOnToolsVersion = 16.0;};};}; buildConfigurationList = B2000000000000000000000D; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = B20000000000000000000002; productRefGroup = B20000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (B2000000000000000000000C,); };
+ B2000000000000000000000D = {isa = XCConfigurationList; buildConfigurations = (B2000000000000000000000F, B20000000000000000000010,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ B2000000000000000000000E = {isa = XCConfigurationList; buildConfigurations = (B20000000000000000000011, B20000000000000000000012,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ B2000000000000000000000F = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; SDKROOT = iphoneos;}; name = Debug; };
+ B20000000000000000000010 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; SDKROOT = iphoneos;}; name = Release; };
+ B20000000000000000000011 = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Manual; INFOPLIST_FILE = PaymentDetailDemo/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PaymentDetailDemo; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = NO;}; name = Debug; };
+ B20000000000000000000012 = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Manual; INFOPLIST_FILE = PaymentDetailDemo/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PaymentDetailDemo; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = NO;}; name = Release; };
+ }
+ rootObject = B20000000000000000000001;
+}
