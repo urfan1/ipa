@@ -61,7 +61,7 @@ struct ContentView: View {
                 Button("取消", role: .cancel) {}
                 Button("恢复", role: .destructive) { reset() }
             }
-            .onChange(of: pickerItem) { _, item in
+            .onChange(of: pickerItem) { item in
                 Task {
                     guard let data = try? await item?.loadTransferable(type: Data.self) else { return }
                     logoData = data
